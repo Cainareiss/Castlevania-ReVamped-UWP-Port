@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10" xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10" IgnorableNamespaces="uap">
+  <Identity Name="ReVamped.NativePreview" Publisher="CN=ReVampedDev" Version="0.1.0.27" ProcessorArchitecture="x64" />
+  <Properties><DisplayName>ReVamped Native Preview</DisplayName><PublisherDisplayName>ReVampedDev</PublisherDisplayName><Logo>Assets\Logo50.png</Logo></Properties>
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Xbox" MinVersion="10.0.17763.0" MaxVersionTested="10.0.26100.0" />
+    <TargetDeviceFamily Name="Windows.Universal" MinVersion="10.0.17763.0" MaxVersionTested="10.0.26100.0" />
+    <PackageDependency Name="Microsoft.VCLibs.140.00" Publisher="CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US" MinVersion="14.0.27323.0" />
+  </Dependencies>
+  <Resources><Resource Language="en-US" /></Resources>
+  <Applications><Application Id="App" Executable="ReVamped.exe" EntryPoint="ReVamped.App">
+    <uap:VisualElements DisplayName="ReVamped Native Port" Description="Native port in development" BackgroundColor="#460F1E" Square150x150Logo="Assets\Logo150.png" Square44x44Logo="Assets\Logo44.png" />
+  </Application></Applications>
+</Package>

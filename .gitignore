@@ -1,0 +1,25 @@
+# Local builds, packages and signing material
+build/
+native/build/
+native/investigation/
+native/wrapper/build-vm/
+native/third_party/SDL3-uwp/build/
+*.msix
+*.appx
+*.appxbundle
+*.pfx
+*.cer
+*.pem
+*.key
+*.pdb
+*.dmp
+
+# Locally imported game data and assets
+native/assets/
+data.win
+*.wav
+*.ogg
+*.mp3
+*.flac
+__pycache__/
+*.py[cod]
